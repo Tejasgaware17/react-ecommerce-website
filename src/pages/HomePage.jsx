@@ -1,4 +1,5 @@
 import { Header } from "../components/Header"
+import Checkmark from "../assets/icons/checkmark.png"
 import "./HomePage.css"
 
 export function HomePage() {
@@ -48,7 +49,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={Checkmark} />
               Added
             </div>
 
@@ -90,7 +91,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={Checkmark} />
               Added
             </div>
 
@@ -134,7 +135,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src={Checkmark} />
               Added
             </div>
 
