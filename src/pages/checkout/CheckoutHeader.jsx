@@ -1,6 +1,6 @@
 import { NavLink } from "react-router"
-import Logo from '../../assets/logo.png'
-import MobileLogo from '../../assets/mobile-logo.png'
+import Logo from "../../assets/logo.png"
+import MobileLogo from "../../assets/mobile-logo.png"
 import CheckoutLockIcon from "../../assets/icons/checkout-lock-icon.png"
 import "./CheckoutHeader.css"
 
