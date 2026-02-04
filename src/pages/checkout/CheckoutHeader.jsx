@@ -4,7 +4,8 @@ import MobileLogo from "../../assets/mobile-logo.png"
 import CheckoutLockIcon from "../../assets/icons/checkout-lock-icon.png"
 import "./CheckoutHeader.css"
 
-export function CheckoutHeader() {
+export function CheckoutHeader({ cart }) {
+  const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0)
   return (
     <div className="checkout-header">
       <div className="header-content">
@@ -18,7 +19,7 @@ export function CheckoutHeader() {
         <div className="checkout-header-middle-section">
           Checkout (
           <NavLink className="return-to-home-link" to="/">
-            3 items
+            {totalItems > 0 ? (totalItems === 1 ? "1 item" : `${totalItems} items`) : "No items"}
           </NavLink>
           )
         </div>
