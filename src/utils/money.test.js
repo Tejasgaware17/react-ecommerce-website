@@ -10,4 +10,12 @@ describe("formatPrice", () => {
 		expect(formatPrice(1899)).toBe("$18.99")
 		expect(formatPrice(100)).toBe("$1.00")
 	})
+
+	it("formats 0 cents as $0.00", () => {
+		expect(formatPrice(0)).toBe("$0.00")
+	})
+
+	it("formats negative number", () => {
+		expect(formatPrice(-999)).toBe("-$9.99")
+	})
 })
