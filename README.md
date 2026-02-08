@@ -14,6 +14,35 @@ https://youtu.be/TtPXvEcE11E
 
 ---
 
+## Screenshots
+
+### Homepage
+![Homepage](./screenshots/homepage.png)
+
+## Mobile screen
+![Mobile-screens](./screenshots/mobile-screens.png)
+
+### Cart functionality
+
+- Cart item update, delete and delivery updates
+- Realtime payment summary updates
+
+![Update-cart](./screenshots/update-cart.gif)
+
+### Add to cart feature
+
+- Handles Cart renders and update
+
+![Add-to-cart](./screenshots/add-to-cart.gif)
+
+### Orders
+![Orders](./screenshots/orderpage.png)
+
+### Order tracking
+![Tracking](./screenshots/trackingpage.png)
+
+---
+
 ## Tech Stack
 
 * **Library:** React 19
