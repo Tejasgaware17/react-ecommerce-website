@@ -54,6 +54,9 @@
 }
 
 @media (max-width: 575px) {
+  .home-page {
+    margin-top: 90px;
+  }
   .home-page .products-grid {
     grid-template-columns: repeat(2, 1fr);
   }
